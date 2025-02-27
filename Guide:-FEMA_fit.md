@@ -106,7 +106,7 @@ A useful starting point to get familiar with calling ``FEMA_fit`` is to look at 
 
 # How to get help:
 
-Please feel free to open an issue on [GitHub](http://github.com/cmig-research-group/cmig_tools/issues) and we will be happy to help!
+If you have a question regarding using FEMA, please use the [Discussions](https://github.com/cmig-research-group/cmig_tools/discussions) board to ask a question; if you have found a bug or have an enhancement idea, please feel free to open an [issue](http://github.com/cmig-research-group/cmig_tools/issues). We will be happy to help!
 
 # Citation:
 
