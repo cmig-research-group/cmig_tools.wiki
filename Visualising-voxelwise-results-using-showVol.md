@@ -99,22 +99,23 @@ showVol(viewVol)
 ```
 
 This will bring up the `showVol` GUI, with two volumes loaded. The first will be a greyscale image of the statistical map we passed to convertFEMAVols. The `VoxVal` field on the bottom gives the value for that voxel. 
+![fig2_convertFEMAVols_vol1](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig2.png)
 
 The second volume is the colormap view of the statistical map: 
- 
+ ![fig3__convertFEMAVols_vol2](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig3.png)
 
 To add ROI outlines and overlays, click on the field that says `-pick atlas` on the bottom right and select the atlas from which you wish to add ROIs. The options are `aseg`, `aparcaseg`, `fiber`, `thalamus` and `pauli`.
-
+![fig4_select_atlas](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig4.png)
 
 Here we can select multiple ROIs to overlay
-
+![fig5_select_rois](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig5.png)
 
 Which then brings up the ROI overlays. 
-
+![fig6_roi_outline](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig6.png)
+![fig7_roi_outline](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig7.png)
 
 The slider below the atlas selection field allows to increase or decrease the opacity for the ROI fills. 
-
-
+![fig8_roi_filled](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig8.png)
 
 # Running showVol for the first time
 
@@ -126,7 +127,7 @@ showVol(viewVol)
 ```
 
 And a Matlab window will pop-up: 
- 
+ ![fig9_matlab_window](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig9.png)
 
 Here you can edit your `abcdConfig.json` file to include the path to where you saved the ABCD3 atlas showVol data. 
 ```
