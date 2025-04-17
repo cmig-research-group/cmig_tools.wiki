@@ -108,7 +108,7 @@ To add ROI outlines and overlays, click on the field that says `-pick atlas` on 
 ![fig4_select_atlas](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig4.png)
 
 Here we can select multiple ROIs to overlay
-![fig5_select_rois](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig5.png)
+edit fig
 
 Which then brings up the ROI overlays. 
 ![fig6_roi_outline](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig6.png)
