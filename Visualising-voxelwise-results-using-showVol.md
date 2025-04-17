@@ -10,21 +10,21 @@ You should maintain the following directory structure for the ABCD3 atlas data:
 ```
 showVolData
 ├── Atlas
-│   ├── 6.0_ABCD3_cor10
-│   │   ├── CO_6.0_ABCD3_cor10.mat
-│   │   ├── T1_6.0_ABCD3_cor10.mat
-│   │   ├── T2_6.0_ABCD3_cor10.mat
-│   │   ├── aparcaseg_rgb_6.0_ABCD3_cor10.mat
-│   │   ├── aseg_rgb_6.0_ABCD3_cor10.mat
-│   │   ├── fiber_rgb_6.0_ABCD3_cor10.mat
-│   │   ├── pauli_T1_6.0_ABCD3_cor10.mat
-│   │   ├── pauli_T2_6.0_ABCD3_cor10.mat
-│   │   ├── pauli_rgb_6.0_ABCD3_cor10.mat
-│   │   ├── pauli_rgb_T1_6.0_ABCD3_cor10.mat
-│   │   ├── showVolAtlases_6.0_ABCD3_cor10.mat
-│   │   ├── thalamus_T1_6.0_ABCD3_cor10.mat
-│   │   ├── thalamus_rgb_6.0_ABCD3_cor10.mat
-│   │   └── thalamus_rgb_T1_6.0_ABCD3_cor10.mat
+    ├── 6.0_ABCD3_cor10
+        ├── CO_6.0_ABCD3_cor10.mat
+        ├── T1_6.0_ABCD3_cor10.mat
+        ├── T2_6.0_ABCD3_cor10.mat
+        ├── aparcaseg_rgb_6.0_ABCD3_cor10.mat
+        ├── aseg_rgb_6.0_ABCD3_cor10.mat
+        ├── fiber_rgb_6.0_ABCD3_cor10.mat
+        ├── pauli_T1_6.0_ABCD3_cor10.mat
+        ├── pauli_T2_6.0_ABCD3_cor10.mat
+        ├── pauli_rgb_6.0_ABCD3_cor10.mat
+        ├── pauli_rgb_T1_6.0_ABCD3_cor10.mat
+        ├── showVolAtlases_6.0_ABCD3_cor10.mat
+        ├── thalamus_T1_6.0_ABCD3_cor10.mat
+        ├── thalamus_rgb_6.0_ABCD3_cor10.mat
+        └── thalamus_rgb_T1_6.0_ABCD3_cor10.mat
 ```
 
 To complete the `showVol` setup you will need to run the `showVol` command, however we first need to prepare the inputs for `showVol`. 
