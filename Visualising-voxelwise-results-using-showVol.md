@@ -46,7 +46,7 @@ showVol(vol_z)
 If this is your first time running the showVol command, please review the Running showVol for the first time section. 
 
 Running the showVol command will bring up the showVol GUI
-![]
+![fig1_showVol_GUI](https://github.com/cmig-research-group/cmig_tools/blob/main/docs/pictures/showVolWiki/fig1.png)
 
 Here each volume represents the z statistics for a single variable in our model. 
 
