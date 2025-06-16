@@ -29,7 +29,7 @@ It is strongly recommended that you only include data from participants whose MR
 
 # Create your design matrix
 ## Loading your DEAP dataset in R
-If you choose to not use [our .yml file](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R) to set up a conda environment for `makeDesign`, you still need to install and load the necessary R libraries:
+If you choose to not use [our .yml file to set up a conda environment for `makeDesign`](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R) , you still need to install and load the necessary R libraries:
 ```
 install.packages(c('tidyverse', 'psych', 'ordinal', 'pracma', 'plyr',  'dplyr', 'Matrix', 'arrow'))
 ```
