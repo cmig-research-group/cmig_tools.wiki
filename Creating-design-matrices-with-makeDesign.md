@@ -1,4 +1,4 @@
-Before trying to generate your design matrices, make sure that [your R enviuronment is set uop correctly](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R)
+Before trying to generate your design matrices, make sure that [your R enviuronment is set up correctly](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R)
 
 When running FEMA with ABCD data using the FEMA_wrapper function, the design matrix supplied to `FEMA_wrapper` needs to be in a specific format with specific variables included. The participant ID, visit ID, family ID and age variables __must__ be included as the first 4 columns, in that order, for use by FEMA to intersect with imaging data and calculate random effects.
 
