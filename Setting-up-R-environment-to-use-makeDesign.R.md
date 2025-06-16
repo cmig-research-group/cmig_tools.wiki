@@ -15,5 +15,5 @@ And activate it
 conda activate fema_env
 ```
 
-
+Now [you can create your design matrices using makeDesign.R](https://github.com/cmig-research-group/cmig_tools/wiki/Creating-design-matrices-with-makeDesign)
 
