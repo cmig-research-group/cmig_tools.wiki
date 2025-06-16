@@ -1,3 +1,5 @@
+Before trying to generate your design matrices, make sure that [your R enviuronment is set uop correctly](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R)
+
 When running FEMA with ABCD data using the FEMA_wrapper function, the design matrix supplied to `FEMA_wrapper` needs to be in a specific format with specific variables included. The participant ID, visit ID, family ID and age variables __must__ be included as the first 4 columns, in that order, for use by FEMA to intersect with imaging data and calculate random effects.
 
 The variables included in the design matrix from column 5 onwards will comprise the design matrix used by FEMA. This means that if you wish to include age as a predictor in your model, you need to include it in your design matrix.
@@ -27,7 +29,7 @@ It is strongly recommended that you only include data from participants whose MR
 
 # Create your design matrix
 ## Loading your DEAP dataset in R
-Install and load the necessary R libraries:
+If you choose to not use [our .yml file](https://github.com/cmig-research-group/cmig_tools/wiki/Setting-up-R-environment-to-use-makeDesign.R) to set up a conda environment for `makeDesign`, you still need to install and load the necessary R libraries:
 ```
 install.packages(c('tidyverse', 'psych', 'ordinal', 'pracma', 'plyr',  'dplyr', 'Matrix', 'arrow'))
 ```
