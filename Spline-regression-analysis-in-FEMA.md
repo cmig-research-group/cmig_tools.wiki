@@ -121,7 +121,7 @@ close all
 You can create your design matrix as outlined in the [Creating design matrices with makeDesign](https://github.com/cmig-research-group/cmig_tools/wiki/Creating-design-matrices-with-makeDesign) tutorial, making sure to include all the basis functions `{var_interest}_bf` as continuous variables in your design matrix. 
 
 # Run FEMA 
-Run FEMA as outlined in the Running analyses using FEMA_wrapper tutorial. 
+Run FEMA as outlined in the [Running analyses using FEMA_wrapper](https://github.com/cmig-research-group/cmig_tools/wiki/Running-analyses-using-FEMA_wrapper) tutorial. 
 Convert the test statistics output by FEMA into a brain volume or surface 
 We can convert the voxelwise or vertexwise test statistics of a FEMA analysis using spline basis functions into 4D volumes or cortical surfaces using the FEMA_convert_splinevols and FEMA_convert_splinesurfs functions, respectively.
 ## Voxelwise
