@@ -3,7 +3,7 @@
 # Setting up showVol
 Get the ABCD3 atlas for showVol 
 ```
-link to download showVol atlas data to follow soon!
+https://zenodo.org/records/17258390
 ```
 
 You should maintain the following directory structure for the ABCD3 atlas data: 
