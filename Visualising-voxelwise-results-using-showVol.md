@@ -1,10 +1,7 @@
 `showVol` is a tool to plot whole brain voxelwise statistics. It uses an interactive GUI that allows the user to move around the brain, explore effects from different planes and overlay regions of interest (ROIs). For the ABCD Study, subcortical parcellations from Freesurfer and other external atlases have been registered to the ABCD atlas space. For these to provide accurate spatial labelling, statistical volumes also need to be within the ABCD atlas space. The function `convertFEMAVols` ensures volume data are aligned with these ROIs. This function also allows the user to set color overlays of statistical effects on top of a background image (default: T1w image).
 
 # Setting up showVol
-Get the ABCD3 atlas for showVol 
-```
-https://zenodo.org/records/17258390
-```
+Get the ABCD3 atlas for showVol from [Zenodo](https://zenodo.org/records/17258390)
 
 You should maintain the following directory structure for the ABCD3 atlas data: 
 ```
