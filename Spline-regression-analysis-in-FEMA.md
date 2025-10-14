@@ -31,7 +31,7 @@ knots = [9 12 15 18];
 We need to specify the type of splines, `splineType`, we would like to use in our model. The options are 
 1. `nsk` - natural cubic splines with unit heights at knots
 2. `nsk-R` - natural cubic splines with unit heights at knots created using nsk in 
-3. `ns` -  naturalnautral cubic splines
+3. `ns` -  natural cubic splines
 4. `bs` - B-splines
 
 
