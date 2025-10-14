@@ -3,7 +3,7 @@ We can model nonlinear associations between imaging data and variables of intere
 # Create basis functions 
 Load the DEAP dataset that contains the variable you would like to model using splines. 
 ```
-fname_deapdata1 =<- '/path/to/deap/datafile1.csv'
+fname_deapdata1 = '/path/to/deap/datafile1.csv'
 data = readtable(fname_general);
 ```
 
